@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace TestClient;
+
+public class SimpleMessage
+{
+    public string Message { get; set; } = null!;
+
+    public DateTime TimeSend { get; set; } = DateTime.UtcNow;
+
+    public int Id { get; set; }
+
+    public int ClientId { get; set; }
+}
